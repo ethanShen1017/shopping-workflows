@@ -1,0 +1,15 @@
+{
+  "name": "shopping-workflows",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Offline shopping workflow experiments with synthetic inputs and simulated receipts.",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "test": "node --test",
+    "demo": "node examples/demo.mjs",
+    "compare": "node examples/compare.mjs"
+  }
+}
